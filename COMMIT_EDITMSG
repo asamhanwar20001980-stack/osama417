@@ -1,0 +1,10 @@
+Remove pricing section and related navigation links
+
+Removes the entire pricing section, including its navigation link, hero button reference, and associated `useInView` hook from `PortfolioPage.tsx`.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 1d06de5b-6c5f-45b0-a64c-a9ce9aff6596
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 73b93a0b-7e19-425d-b412-4129a04619e5
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/72b541b5-b7b4-4424-b205-77145f10252d/1d06de5b-6c5f-45b0-a64c-a9ce9aff6596/fLgFOhE
+Replit-Helium-Checkpoint-Created: true
